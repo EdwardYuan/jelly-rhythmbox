@@ -1,0 +1,7 @@
+[Plugin]
+Loader=python3
+Module=jellyfin_source
+IAge=2
+Name=Jellyfin
+Description=Browse and play music from a Jellyfin server
+Description[zh_CN]=浏览并播放 Jellyfin 服务器上的音乐
